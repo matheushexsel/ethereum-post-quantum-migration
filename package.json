@@ -1,0 +1,7 @@
+{
+  "name": "ethereum-post-quantum-migration",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "compile": "node scripts/compile.js" },
+  "devDependencies": { "solc": "0.8.28" }
+}
